@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Nudge",
+  "version": "1.0",
+  "description": "Gently nudge yourself to take breaks when distracted.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "notifications",
+    "alarms"
+  ],
+  "host_permissions": ["<all_urls>"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "DistractedIcon.png",
+    "48": "DistractedIcon.png",
+    "128": "DistractedIcon.png"
+  },
+  "action": {
+    "default_icon": "DistractedIcon.png",
+    "default_title": "Focus Nudge"
+  }
+}
